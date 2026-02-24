@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Portfolio Assets</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 10px 5px;
+        }
+        button:hover {
+            background: #1d4ed8;
+        }
+        .status {
+            margin-top: 20px;
+            padding: 15px;
+            background: #e8f4fd;
+            border-radius: 5px;
+            border-left: 4px solid #2563eb;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Portfolio Website Assets Creator</h1>
+        <p>This tool will help create placeholder images for your portfolio website.</p>
+        
+        <button onclick="createAssets()">Create All Assets</button>
+        <button onclick="createFavicon()">Create Favicon Only</button>
+        
+        <div id="status" class="status">
+            Status: Ready to create assets
+        </div>
+        
+        <div style="margin-top: 20px;">
+            <h3>Manual Instructions:</h3>
+            <p>If the automated tool doesn't work, you can manually create these files:</p>
+            <ul>
+                <li>Create a folder named "assets" in your portfolio-website directory</li>
+                <li>Create 6 image files (400x300px) named project1.jpg through project6.jpg</li>
+                <li>Create a favicon.ico file (32x32px)</li>
+                <li>Use any image editor or online tool to create these placeholder images</li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        function updateStatus(message) {
+            document.getElementById('status').innerHTML = `Status: ${message}`;
+        }
+
+        function createImageCanvas(width, height, text, bgColor) {
+            const canvas = document.createElement('canvas');
+            canvas.width = width;
+            canvas.height = height;
+            const ctx = canvas.getContext('2d');
+            
+            // Draw background
+            ctx.fillStyle = bgColor;
+            ctx.fillRect(0, 0, width, height);
+            
+            // Draw text
+            ctx.fillStyle = 'white';
+            ctx.font = 'bold 24px Arial';
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillText(text, width/2, height/2);
+            
+            // Draw border
+            ctx.strokeStyle = 'rgba(255,255,255,0.3)';
+            ctx.lineWidth = 2;
+            ctx.strokeRect(10, 10, width-20, height-20);
+            
+            return canvas;
+        }
+
+        function downloadCanvas(canvas, filename) {
+            const link = document.createElement('a');
+            link.download = filename;
+            link.href = canvas.toDataURL('image/jpeg', 0.8);
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        }
+
+        function createFavicon() {
+            updateStatus('Creating favicon...');
+            
+            const canvas = document.createElement('canvas');
+            canvas.width = 32;
+            canvas.height = 32;
+            const ctx = canvas.getContext('2d');
+            
+            // Draw favicon background
+            ctx.fillStyle = '#2563eb';
+            ctx.fillRect(0, 0, 32, 32);
+            
+            // Draw text
+            ctx.fillStyle = 'white';
+            ctx.font = 'bold 16px Arial';
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillText('TS', 16, 16);
+            
+            // Create download link
+            const link = document.createElement('a');
+            link.download = 'favicon.ico';
+            link.href = canvas.toDataURL('image/png');
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            
+            updateStatus('Favicon created! Download should start automatically.');
+        }
+
+        function createAssets() {
+            updateStatus('Creating all assets...');
+            
+            const projects = [
+                { name: 'project1.jpg', text: 'E-Commerce App', color: '#2563eb' },
+                { name: 'project2.jpg', text: 'Task Manager', color: '#10b981' },
+                { name: 'project3.jpg', text: 'Fitness Tracker', color: '#f59e0b' },
+                { name: 'project4.jpg', text: 'Social App', color: '#8b5cf6' },
+                { name: 'project5.jpg', text: 'Analytics Dashboard', color: '#ef4444' },
+                { name: 'project6.jpg', text: 'Travel Guide', color: '#06b6d4' }
+            ];
+
+            // Create favicon first
+            createFavicon();
+            
+            // Create project images
+            setTimeout(() => {
+                projects.forEach((project, index) => {
+                    setTimeout(() => {
+                        const canvas = createImageCanvas(400, 300, project.text, project.color);
+                        downloadCanvas(canvas, project.name);
+                        
+                        if (index === projects.length - 1) {
+                            updateStatus('All assets created! Downloads should start automatically.');
+                        }
+                    }, index * 500);
+                });
+            }, 1000);
+        }
+    </script>
+</body>
+</html>

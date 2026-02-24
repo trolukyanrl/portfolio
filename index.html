@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trolukya Sonowal | Mobile & Web Developer</title>
+    <meta name="description" content="Portfolio of Trolukya Sonowal - Cross-platform Mobile Developer specializing in React Native, Flutter, Xamarin and Web Development">
+    <meta name="keywords" content="mobile developer, react native, flutter, xamarin, web developer, portfolio">
+    <meta name="author" content="Trolukya Sonowal">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">Trolukya Sonowal</a>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#portfolio" class="nav-link">Portfolio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#experience" class="nav-link">Experience</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="nav-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+
+
+    <!-- About Section (Home Landing) -->
+    <section id="home" class="about">
+        <div class="container">
+            <h2 class="section-title">Welcome to my Portfolio</h2>
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="profile-circle">
+                        <div class="profile-overlay"></div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <h1 class="about-subtitle">Hi, I'm <span class="highlight">Trolukya Sonowal</span></h1>
+                    <h3 class="hero-subtitle">Passionate Software Developer with Cross-Platform Expertise</h3>
+                    <p class="about-text">
+                        I'm a dedicated mobile and web developer with a passion for creating exceptional user experiences. 
+                        My expertise lies in cross-platform development, allowing me to build applications that reach 
+                        users on any device while maintaining native performance and feel.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h4>4+</h4>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>1+</h4>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>10+</h4>
+                            <p>Technologies Mastered</p>
+                        </div>
+                    </div>
+                    <div class="about-actions">
+                        <a href="#" class="btn btn-primary">Download Resume</a>
+                        <a href="#contact" class="btn btn-outline">Let's Talk</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">My Portfolio</h2>
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+                <button class="filter-btn" data-filter="web">Web Projects</button>
+                <button class="filter-btn" data-filter="cross-platform">Cross-Platform</button>
+            </div>
+            <div class="portfolio-grid">
+                <!-- Project 1: Fire Safety App -->
+                <div class="portfolio-item" data-category="mobile">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1599522319046-f18734088bea?w=500&h=300&fit=crop" alt="Fire Safety App">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-links">
+                                <a href="https://github.com/trolukyanrl" target="_blank" rel="noopener noreferrer" class="portfolio-link"><i class="fas fa-eye"></i></a>
+                                <a href="https://github.com/trolukyanrl" target="_blank" rel="noopener noreferrer" class="portfolio-link"><i class="fas fa-code"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Fire Safety Asset Management</h3>
+                        <p>React Native (Expo SDK 54) • SQL • QR Scanning</p>
+                        <div class="tech-tags">
+                            <span>React Native</span>
+                            <span>Expo</span>
+                            <span>SQL</span>
+                            <span>Axios</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Online Examination System -->
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=500&h=300&fit=crop" alt="Online Examination System">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-links">
+                                <a href="https://github.com/trolukyanrl" target="_blank" rel="noopener noreferrer" class="portfolio-link"><i class="fas fa-eye"></i></a>
+                                <a href="https://github.com/trolukyanrl" target="_blank" rel="noopener noreferrer" class="portfolio-link"><i class="fas fa-code"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Online Examination System</h3>
+                        <p>Next.js • Node.js • MongoDB</p>
+                        <div class="tech-tags">
+                            <span>Next.js</span>
+                            <span>React</span>
+                            <span>MongoDB</span>
+                            <span>JWT</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Student Resource App -->
+                <div class="portfolio-item" data-category="cross-platform">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1501504905252-473c47e087f8?w=500&h=300&fit=crop" alt="Student Resource App">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-links">
+                                <a href="https://github.com/trolukyanrl" target="_blank" rel="noopener noreferrer" class="portfolio-link"><i class="fas fa-eye"></i></a>
+                                <a href="https://github.com/trolukyanrl" target="_blank" rel="noopener noreferrer" class="portfolio-link"><i class="fas fa-code"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Student Resource & Job Updates</h3>
+                        <p>React Native • Node.js • Appwrite</p>
+                        <div class="tech-tags">
+                            <span>React Native</span>
+                            <span>Expo</span>
+                            <span>Appwrite</span>
+                            <span>Node.js</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3><i class="fas fa-mobile-alt"></i> Mobile Development</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">React Native</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Flutter</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3><i class="fas fa-globe"></i> Web Development</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">JavaScript</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">React</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Next.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Node.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">HTML/CSS</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 95%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3><i class="fas fa-database"></i> Backend & Tools</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Firebase</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">MongoDB</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Git & GitHub</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">AWS</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 70%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Docker</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">My Experience</h2>
+            
+            <div class="experience-grid">
+                <!-- Subsection 1: Working Experience -->
+                <div class="experience-column">
+                    <h3 class="subsection-title"><i class="fas fa-briefcase"></i> Working Experience</h3>
+                    <div class="experience-timeline">
+                        <!-- Experience Item 1 -->
+                        <div class="experience-item">
+                            <div class="experience-dot"></div>
+                            <div class="experience-content">
+                                <div class="experience-header">
+                                    <h3>Software Developer (Trainee)</h3>
+                                    <span class="experience-date">2025 - Present</span>
+                                </div>
+                                <h4 class="experience-company">Numaligarh Refinary Ltd.</h4>
+                                <p class="experience-description">
+                                    Currently working as a Software Developer Trainee, leading the development of a Fire Safety Asset Management mobile Application to digitally manage and monitor fire safety equipment across the organization.
+                                </p>
+                                <ul class="experience-tasks">
+                                    <li>Developed a role-based Fire Safety Asset Management application for internal operational use.</li>
+                                    <li>Gained hands-on experience in developing enterprise-level applications for a large industrial organization.</li>
+                                    <li>Strengthened knowledge of role-based access control (RBAC) and secure authentication mechanisms.</li>
+                                    <li>Improved problem-solving skills while working in a production-oriented industrial environment.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Experience Item 2 -->
+                        <div class="experience-item">
+                            <div class="experience-dot"></div>
+                            <div class="experience-content">
+                                <div class="experience-header">
+                                    <h3>Full Stack Developer (Internship)</h3>
+                                    <span class="experience-date">2025</span>
+                                </div>
+                                <h4 class="experience-company">NIELIT Tezpur EC</h4>
+                                <p class="experience-description">
+                                    Worked as a Web Development Intern where I contributed to the development of web-based applications and academic project systems.
+                                </p>
+                                <ul class="experience-tasks">
+                                    <li>Assisted in designing and developing responsive web interfaces using modern JavaScript technologies.</li>
+                                    <li>Participated in backend development, implementing server-side logic, API integration, and database connectivity.</li>
+                                    <li>Strengthened practical knowledge of full-stack development, version control using Git, and real-world project workflows.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Subsection 2: Project Based Experience -->
+                <div class="experience-column">
+                    <h3 class="subsection-title"><i class="fas fa-project-diagram"></i>Project Based Experience</h3>
+                    <div class="experience-timeline">
+                        <!-- Project Item 1 -->
+                        <div class="experience-item">
+                            <div class="experience-dot"></div>
+                            <div class="experience-content">
+                                <div class="experience-header">
+                                    <h3>Fire Safety Asset Management App(mobile app)</h3>
+                                    <span class="experience-date">2026</span>
+                                </div>
+                                <h4 class="experience-company">PSU Project</h4>
+                                <p class="experience-description">
+                                    Developed a role‑based app for a PSU using <strong>React Native</strong> with <strong>Expo SDK</strong> and <strong>React</strong> to manage fire safety assets via QR scanning.
+                                </p>
+                                <ul class="experience-tasks">
+                                    <li>Implemented navigation using <strong>React Navigation</strong> (Native Stack & Bottom Tabs) and <strong>Axios</strong> for API calls.</li>
+                                    <li>Integrated <strong>Expo Camera</strong> for QR code verification and <strong>SQL</strong> for reliable asset data management.</li>
+                                    <li>Built role-based dashboards to monitor inspection tasks, compliance, and asset mapping flows.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Project Item 2 -->
+                        <div class="experience-item">
+                            <div class="experience-dot"></div>
+                            <div class="experience-content">
+                                <div class="experience-header">
+                                    <h3>Student Resources & Job Updates App(mobile app)</h3>
+                                    <span class="experience-date">2025</span>
+                                </div>
+                                <h4 class="experience-company">Cross-Platform Mobile Project</h4>
+                                <p class="experience-description">
+                                    Developed a cross-platform mobile application providing access to question papers, study materials, and real-time job updates using <strong>React Native</strong> and <strong>Expo</strong>.
+                                </p>
+                                <ul class="experience-tasks">
+                                    <li>Implemented backend using <strong>Node.js</strong> and <strong>Express.js</strong> with <strong>Appwrite</strong> database.</li>
+                                    <li>Integrated <strong>Firebase Auth</strong> for secure student authentication and <strong>RESTful APIs</strong> for data sync.</li>
+                                    <li>Utilized <strong>Expo CLI</strong> and <strong>EAS Build</strong> for streamlined development and deployment.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Project Item 3 -->
+                        <div class="experience-item">
+                            <div class="experience-dot"></div>
+                            <div class="experience-content">
+                                <div class="experience-header">
+                                    <h3>Online Examination System(Web app)</h3>
+                                    <span class="experience-date">2025</span>
+                                </div>
+                                <h4 class="experience-company">Institute Project</h4>
+                                <p class="experience-description">
+                                    Developed a full-stack examination system using <strong>Next.js</strong>, <strong>React</strong>, and <strong>JavaScript</strong>, featuring secure authentication and automated management.
+                                </p>
+                                <ul class="experience-tasks">
+                                    <li>Implemented <strong>Next.js API Routes</strong> and <strong>Node.js</strong> for a unified backend architecture.</li>
+                                    <li>Utilized <strong>MongoDB</strong> for flexible data storage and <strong>JWT / Session-based</strong> authentication.</li>
+                                    <li>Architected <strong>RESTful APIs</strong> for seamless data exchange between frontend and backend.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Let's Start a Conversation</h3>
+                    <p class="contact-text">
+                        Interested in working together? I'd love to hear about your project 
+                        and how I can help you bring it to life.
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>trolukyasonowal123@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+91 9101085254</p>
+                                <a href="https://wa.me/919101085254" target="_blank" rel="noopener noreferrer" style="color: #25D366; font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; gap: 5px; margin-top: 5px;">
+                                    <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                                </a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Jorhat, Assam, India</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Trolukya</h3>
+                    <p>Cross-Platform Developer</p>
+                </div>
+                <div class="footer-links">
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#experience">Experience</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <a href="https://www.linkedin.com/in/trolukya-sonowal-ba6665337" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/trolukyanrl" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                    <a href="https://wa.me/919101085254" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://www.instagram.com/tralukyaxonowal?igsh=dDF6dGd1amJiY2o1" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Trolukya Sonowal. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
